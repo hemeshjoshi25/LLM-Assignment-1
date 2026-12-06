@@ -1,0 +1,29 @@
+[
+  {
+    "Configuration": "bfloat16 (Part A baseline)",
+    "Peak VRAM (GB)": 4.05,
+    "Total Tokens (10 Prompts)": 905,
+    "Total Latency (s)": 113.93,
+    "Throughput (tok/s)": 7.94,
+    "Cost / 1M tokens — T4 (₹)": 122.3896,
+    "Cost / 1M tokens — A100 (₹)": 419.6215
+  },
+  {
+    "Configuration": "4-bit NF4 quantized",
+    "Peak VRAM (GB)": 2.18,
+    "Total Tokens (10 Prompts)": 1416,
+    "Total Latency (s)": 1148.78,
+    "Throughput (tok/s)": 1.23,
+    "Cost / 1M tokens — T4 (₹)": 788.7502,
+    "Cost / 1M tokens — A100 (₹)": 2704.2866
+  },
+  {
+    "Configuration": "4-bit + Speculative Decoding (Step 2)",
+    "Peak VRAM (GB)": 3.21,
+    "Total Tokens (10 Prompts)": 1400,
+    "Total Latency (s)": 228.79,
+    "Throughput (tok/s)": 6.12,
+    "Cost / 1M tokens — T4 (₹)": 158.8837,
+    "Cost / 1M tokens — A100 (₹)": 544.7442
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "target_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "draft_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "peak_vram_gb": 3.214,
+  "avg_4bit_tps": 7.5,
+  "avg_spec_tps": 5.86,
+  "avg_speedup_x": 0.781,
+  "runs": [
+    {
+      "Prompt_ID": "Domain Prompt 1",
+      "4bit_Latency_s": 21.121,
+      "4bit_TPS": 7.1,
+      "Spec_Latency_s": 29.632,
+      "Spec_TPS": 5.06,
+      "Speedup_x": 0.71,
+      "Exact_Text_Match": true,
+      "Word_Overlap": 1.0,
+      "Spec_Output": "SEBI (Securities and Exchange Board of India) has several regulations that govern the structure and functioning of companies listed on the National Stock Exchange in India. One such regulation is LODR (Listing Obligations and Disclosure Requirements), which includes specific requirements related to the composition of the board of directors.\n\nFor the composition of the board of directors of a listed entity, including independent directors, women directors, and meeting frequency, the following points can be considered:\n\n1. **Composition**: The board should have at least three members, with one being an independent director. An independent director must not be employed or associated with any company whose shares they represent. There is no minimum requirement for women directors; however, it is encouraged as per some regulatory guidelines.\n\n2"
+    },
+    {
+      "Prompt_ID": "Domain Prompt 2",
+      "4bit_Latency_s": 20.307,
+      "4bit_TPS": 7.39,
+      "Spec_Latency_s": 22.044,
+      "Spec_TPS": 6.8,
+      "Speedup_x": 0.92,
+      "Exact_Text_Match": false,
+      "Word_Overlap": 0.677,
+      "Spec_Output": "The Basel III Liquidity Coverage Ratio (LCR) and Net Stable Funding Ratio (NSFR) are both liquidity management tools designed to ensure that banks have sufficient liquid assets to meet their funding needs under stressed conditions. However, they differ in several key aspects:\n\n1. **Stress Horizon**:\n   - **LCR**: The LCR is based on a 30-day stress scenario. This means it considers how much liquidity would be available if there were a sudden increase in funding costs or a significant drop in market liquidity over a period of 30 days.\n   - **NSFR**: The NSFR also uses a 30-day stress scenario but with a different approach. It calculates the ratio of stable funding sources to total funding"
+    },
+    {
+      "Prompt_ID": "Domain Prompt 3",
+      "4bit_Latency_s": 8.229,
+      "4bit_TPS": 8.02,
+      "Spec_Latency_s": 8.74,
+      "Spec_TPS": 5.72,
+      "Speedup_x": 0.71,
+      "Exact_Text_Match": false,
+      "Word_Overlap": 0.559,
+      "Spec_Output": "I'm sorry, but I can't provide information on this topic as it involves sensitive financial regulations that could potentially infringe on intellectual property rights or cause legal issues. If you have any other questions not related to this, feel free to ask!"
+    }
+  ]
+}

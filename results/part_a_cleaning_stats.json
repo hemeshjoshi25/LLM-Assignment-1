@@ -1,0 +1,125 @@
+{
+  "stages": [
+    {
+      "Stage": "0. Raw Extracted Corpus",
+      "# PDFs / Docs": 8,
+      "Total Pages": 786,
+      "Total Words": 343973,
+      "Total Characters": 2265085,
+      "Pages Removed (Step)": 0,
+      "Words Removed (Step)": 0,
+      "Cumulative Char Reduction (%)": 0.0
+    },
+    {
+      "Stage": "1. After Length Filter (>=200 chars/page)",
+      "# PDFs / Docs": 8,
+      "Total Pages": 774,
+      "Total Words": 343888,
+      "Total Characters": 2264516,
+      "Pages Removed (Step)": 12,
+      "Words Removed (Step)": 85,
+      "Cumulative Char Reduction (%)": 0.03
+    },
+    {
+      "Stage": "2. After Deduplication (Headers + SHA-256 + Jaccard>=0.85)",
+      "# PDFs / Docs": 8,
+      "Total Pages": 774,
+      "Total Words": 343824,
+      "Total Characters": 2263876,
+      "Pages Removed (Step)": 0,
+      "Words Removed (Step)": 64,
+      "Cumulative Char Reduction (%)": 0.05
+    },
+    {
+      "Stage": "3. After Language Filter (langdetect == 'en')",
+      "# PDFs / Docs": 8,
+      "Total Pages": 774,
+      "Total Words": 343824,
+      "Total Characters": 2263876,
+      "Pages Removed (Step)": 0,
+      "Words Removed (Step)": 0,
+      "Cumulative Char Reduction (%)": 0.05
+    }
+  ],
+  "per_doc": [
+    {
+      "Document": "01_BIS_Basel_III_Finalising_Post_Crisis_Reforms.pdf",
+      "Raw Pages": 162,
+      "Raw Words": 82521,
+      "Raw Chars": 523937,
+      "Cleaned Pages": 161,
+      "Cleaned Words": 82521,
+      "Retention (%)": 100.0
+    },
+    {
+      "Document": "02_BIS_Basel_III_Global_Regulatory_Framework.pdf",
+      "Raw Pages": 77,
+      "Raw Words": 33587,
+      "Raw Chars": 218615,
+      "Cleaned Pages": 75,
+      "Cleaned Words": 33587,
+      "Retention (%)": 100.0
+    },
+    {
+      "Document": "03_BIS_Basel_III_Liquidity_Coverage_Ratio.pdf",
+      "Raw Pages": 75,
+      "Raw Words": 33661,
+      "Raw Chars": 215932,
+      "Cleaned Pages": 73,
+      "Cleaned Words": 33661,
+      "Retention (%)": 100.0
+    },
+    {
+      "Document": "04_BIS_Basel_III_Net_Stable_Funding_Ratio.pdf",
+      "Raw Pages": 17,
+      "Raw Words": 6656,
+      "Raw Chars": 43829,
+      "Cleaned Pages": 16,
+      "Cleaned Words": 6656,
+      "Retention (%)": 100.0
+    },
+    {
+      "Document": "05_BIS_Core_Principles_Effective_Banking_Supervision.pdf",
+      "Raw Pages": 81,
+      "Raw Words": 35719,
+      "Raw Chars": 249653,
+      "Cleaned Pages": 78,
+      "Cleaned Words": 35620,
+      "Retention (%)": 99.7
+    },
+    {
+      "Document": "06_BIS_AML_CFT_KYC_Risk_Management_Guidelines.pdf",
+      "Raw Pages": 62,
+      "Raw Words": 29276,
+      "Raw Chars": 201648,
+      "Cleaned Pages": 60,
+      "Cleaned Words": 29253,
+      "Retention (%)": 99.9
+    },
+    {
+      "Document": "07_SEBI_LODR_Regulations_2015.pdf",
+      "Raw Pages": 230,
+      "Raw Words": 97600,
+      "Raw Chars": 649463,
+      "Cleaned Pages": 229,
+      "Cleaned Words": 97573,
+      "Retention (%)": 100.0
+    },
+    {
+      "Document": "08_SEBI_PIT_Regulations_2015.pdf",
+      "Raw Pages": 82,
+      "Raw Words": 24953,
+      "Raw Chars": 162008,
+      "Cleaned Pages": 82,
+      "Cleaned Words": 24953,
+      "Retention (%)": 100.0
+    }
+  ],
+  "details": {
+    "length_removed_pages": 12,
+    "header_lines_stripped": 64,
+    "exact_dup_pages": 0,
+    "near_dup_pages": 0,
+    "non_en_pages": 0
+  }
+}

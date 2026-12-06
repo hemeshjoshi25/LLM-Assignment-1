@@ -1,0 +1,14 @@
+# Local Python virtual environment & caches (never commit)
+.venv/
+_hf_cache/
+_jupyter_tmp/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model checkpoints & large adapter binaries
+qlora_checkpoints/
+qlora_adapter_B/
+*.safetensors
+*.bin
+*.pt

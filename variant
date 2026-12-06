@@ -1,0 +1,31 @@
+Variant 3 — Regulatory Compliance Q&A Assistant
+ Banking / FinTech / Insurance — Regulatory Intelligence
+A bank or NBFC wants compliance analysts to quickly locate and interpret regulatory requirements
+across hundreds of circulars, guidelines, and frameworks. An LLM fine-tuned on regulatory documents
+can answer queries such as 'What are RBI's KYC requirements for digital customers?' in seconds —
+significantly reducing manual lookup time.
+Domain Data Sources
+● rbi.org.in RBI Circulars & Master Directions → Notifications → Master Directions (downloadable
+PDFs)
+● sebi.gov.in SEBI Regulations → Legal Framework → Regulations
+● irdai.gov.in IRDAI Guidelines → Regulations → Guidelines & Circulars
+● bis.org Basel III Framework → full Basel III text as PDF
+● fatf-gafi.org FATF Recommendations → Publications → FATF Recommendations PDF
+Sample Instruction Pairs
+instruction response
+What is the maximum LTV ratio for gold loans as per RBI
+guidelines?
+Per RBI Master Direction on Loans and Advances (2023),
+LTV for gold loans must not exceed 75% of the value of
+gold ornaments accepted as collateral.
+What are the KYC requirements for a small savings
+account under RBI norms?
+Under RBI Master Direction on KYC (updated 2023), a
+small account requires a self-certified photograph and
+one officially valid document. Maximum balance: ₹50,000.
+What does SEBI LODR Regulation 17 require for board
+composition?
+SEBI LODR Regulation 17 mandates at least 50%
+independent directors on the board of listed entities. If
+the chairperson is non-executive, at least one-third must
+be independent.

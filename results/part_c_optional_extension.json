@@ -1,0 +1,25 @@
+{
+  "full_stack_metrics": {
+    "Configuration": "Full Stack: 4-bit NF4 + QLoRA Adapter B + Speculative",
+    "Peak VRAM (GB)": 3.23,
+    "Total Tokens (10 Prompts)": 828,
+    "Total Latency (s)": 190.24,
+    "Throughput (tok/s)": 4.35,
+    "Cost / 1M tokens — T4 (₹)": 223.3819,
+    "Cost / 1M tokens — A100 (₹)": 765.8809
+  },
+  "sample_outputs": [
+    {
+      "Prompt_ID": "Domain Prompt 1",
+      "Output": "Regulation 17 mandates that at least one-third of the board must be independent directors, with no less than two women on the board. The board should also hold at least three quarterly meetings annually to ensure timely decision-making during market volatility."
+    },
+    {
+      "Prompt_ID": "Domain Prompt 2",
+      "Output": "The LCR measures an institution's ability to meet its liquidity needs during severe stress scenarios lasting up to 90 days using only high-quality liquid assets. The NSFR requires institutions to hold sufficient stable funding over at least one year under extreme stress conditions involving multiple simultaneous shocks, with the minimum holding ratio set at 2.5%."
+    },
+    {
+      "Prompt_ID": "Domain Prompt 3",
+      "Output": "The SEBI's regulations mandate that all market participants retain their Structured Digital Database records indefinitely to ensure complete transparency into insider transactions. The quarterly trading window must be closed immediately after its first day, with no subsequent openings until the following quarter. Additionally, before initiating any new trades during the trading window, traders must submit a formal trading plan detailing their intended transaction details, which will remain in effect for at least three months."
+    }
+  ]
+}

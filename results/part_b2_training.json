@@ -1,0 +1,57 @@
+{
+  "hyperparams": {
+    "Adapter": "Adapter B (Balanced)",
+    "LoRA Rank (r)": 16,
+    "LoRA Alpha": 32,
+    "Target Modules": "q_proj, v_proj",
+    "LoRA Dropout": 0.05,
+    "Quantization": "4-bit NF4 (double quant, bf16 compute)",
+    "Per-Device Batch Size": 1,
+    "Gradient Accumulation Steps": 4,
+    "Effective Batch Size": 4,
+    "Learning Rate": 0.0002,
+    "LR Scheduler": "cosine (warmup_steps=10)",
+    "Epochs": 6,
+    "Max Sequence Length": 384,
+    "Optimizer": "paged_adamw_8bit",
+    "Precision": "bf16"
+  },
+  "trainable_params": 2179072,
+  "total_params": 890795520,
+  "trainable_pct": 0.2446,
+  "pre_eval_loss": 2.6534,
+  "train_elapsed_sec": 394.05,
+  "train_peak_vram_gb": 2.489,
+  "epoch_logs": [
+    {
+      "Epoch": 1.0,
+      "Train_Loss": 2.3893,
+      "Eval_Loss": 2.4421
+    },
+    {
+      "Epoch": 2.0,
+      "Train_Loss": 2.1799,
+      "Eval_Loss": 2.3273
+    },
+    {
+      "Epoch": 3.0,
+      "Train_Loss": 2.0244,
+      "Eval_Loss": 2.2792
+    },
+    {
+      "Epoch": 4.0,
+      "Train_Loss": 1.9102,
+      "Eval_Loss": 2.2721
+    },
+    {
+      "Epoch": 5.0,
+      "Train_Loss": 1.8504,
+      "Eval_Loss": 2.2742
+    },
+    {
+      "Epoch": 6.0,
+      "Train_Loss": 1.8217,
+      "Eval_Loss": 2.2761
+    }
+  ]
+}

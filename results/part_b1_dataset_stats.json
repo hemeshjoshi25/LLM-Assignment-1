@@ -1,0 +1,16 @@
+{
+  "total_pairs": 80,
+  "train_count": 64,
+  "eval_count": 16,
+  "min_words": 46,
+  "avg_words": 59.39,
+  "max_words": 77,
+  "avg_sft_tokens": 136.14,
+  "max_sft_tokens": 180,
+  "qtypes": {
+    "factual": 38,
+    "procedural": 26,
+    "comparative": 16
+  },
+  "max_template_share_pct": 8.8
+}
